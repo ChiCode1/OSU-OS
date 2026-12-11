@@ -1,0 +1,11 @@
+{
+  "name": "osu-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OSU OS: an interactive intro operating systems course (student project, Oklahoma State University)",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node build.mjs"
+  }
+}
